@@ -1,0 +1,25 @@
+{
+  "file_name": "inv_05_xaf_clean.pdf",
+  "profile": "ohada",
+  "expected_status": "VALID",
+  "expected_anomalies": [],
+  "ground_truth": {
+    "vendor_name": "QUINCAILLERIE MODERNE AKWA",
+    "vendor_tax_id": "P088700192837B",
+    "invoice_number": "FAC-2026-1005",
+    "issue_date": "2026-07-03",
+    "currency": "XAF",
+    "lines": [
+      {
+        "description": "Onduleur 1500VA",
+        "quantity": "1",
+        "unit_price": "85000",
+        "line_total": "85000"
+      }
+    ],
+    "subtotal_ht": "85000",
+    "tax_rate": "0",
+    "tax_amount": "0",
+    "total_ttc": "85000"
+  }
+}

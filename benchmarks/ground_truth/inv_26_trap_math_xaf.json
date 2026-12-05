@@ -1,0 +1,27 @@
+{
+  "file_name": "inv_26_trap_math_xaf.pdf",
+  "profile": "ohada",
+  "expected_status": "QUARANTINE",
+  "expected_anomalies": [
+    "MATH_MISMATCH"
+  ],
+  "ground_truth": {
+    "vendor_name": "SOCIÉTÉ GÉNÉRALE TRAVAUX DLA",
+    "vendor_tax_id": "M061100998877Z",
+    "invoice_number": "FAC-2026-9026",
+    "issue_date": "2026-10-14",
+    "currency": "XAF",
+    "lines": [
+      {
+        "description": "Installation climatisation bureau",
+        "quantity": "1",
+        "unit_price": "100000",
+        "line_total": "100000"
+      }
+    ],
+    "subtotal_ht": "100000",
+    "tax_rate": "19.25",
+    "tax_amount": "19250",
+    "total_ttc": "125000"
+  }
+}

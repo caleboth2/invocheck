@@ -1,0 +1,25 @@
+{
+  "file_name": "inv_09_xaf_receipt.png",
+  "profile": "ohada",
+  "expected_status": "VALID",
+  "expected_anomalies": [],
+  "ground_truth": {
+    "vendor_name": "CAMTEL BUSINESS",
+    "vendor_tax_id": "M099800045612C",
+    "invoice_number": "FAC-2026-1009",
+    "issue_date": "2026-05-13",
+    "currency": "XAF",
+    "lines": [
+      {
+        "description": "Câble RJ45 Cat6 (rouleau 100m)",
+        "quantity": "1",
+        "unit_price": "32500",
+        "line_total": "32500"
+      }
+    ],
+    "subtotal_ht": "32500",
+    "tax_rate": "19.25",
+    "tax_amount": "6256",
+    "total_ttc": "38756"
+  }
+}

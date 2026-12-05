@@ -1,0 +1,25 @@
+{
+  "file_name": "inv_07_xaf_clean.pdf",
+  "profile": "ohada",
+  "expected_status": "VALID",
+  "expected_anomalies": [],
+  "ground_truth": {
+    "vendor_name": "BOULANGERIE PATISSERIE BONAPRISO",
+    "vendor_tax_id": "P041200887766D",
+    "invoice_number": "FAC-2026-1007",
+    "issue_date": "2026-11-27",
+    "currency": "XAF",
+    "lines": [
+      {
+        "description": "Prestation audit IT",
+        "quantity": "3",
+        "unit_price": "150000",
+        "line_total": "450000"
+      }
+    ],
+    "subtotal_ht": "450000",
+    "tax_rate": "19.25",
+    "tax_amount": "86625",
+    "total_ttc": "536625"
+  }
+}

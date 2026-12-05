@@ -1,0 +1,25 @@
+{
+  "file_name": "inv_14_xaf_receipt.png",
+  "profile": "ohada",
+  "expected_status": "VALID",
+  "expected_anomalies": [],
+  "ground_truth": {
+    "vendor_name": "BOULANGERIE PATISSERIE BONAPRISO",
+    "vendor_tax_id": "P041200887766D",
+    "invoice_number": "FAC-2026-1014",
+    "issue_date": "2026-09-08",
+    "currency": "XAF",
+    "lines": [
+      {
+        "description": "Onduleur 1500VA",
+        "quantity": "2",
+        "unit_price": "85000",
+        "line_total": "170000"
+      }
+    ],
+    "subtotal_ht": "170000",
+    "tax_rate": "19.25",
+    "tax_amount": "32725",
+    "total_ttc": "202725"
+  }
+}

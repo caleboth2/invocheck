@@ -1,0 +1,31 @@
+{
+  "file_name": "inv_06_xaf_clean.pdf",
+  "profile": "ohada",
+  "expected_status": "VALID",
+  "expected_anomalies": [],
+  "ground_truth": {
+    "vendor_name": "ENEO CAMEROUN SA",
+    "vendor_tax_id": "M059400001234A",
+    "invoice_number": "FAC-2026-1006",
+    "issue_date": "2026-02-18",
+    "currency": "XAF",
+    "lines": [
+      {
+        "description": "Onduleur 1500VA",
+        "quantity": "1",
+        "unit_price": "85000",
+        "line_total": "85000"
+      },
+      {
+        "description": "Prestation audit IT",
+        "quantity": "4",
+        "unit_price": "150000",
+        "line_total": "600000"
+      }
+    ],
+    "subtotal_ht": "685000",
+    "tax_rate": "19.25",
+    "tax_amount": "131863",
+    "total_ttc": "816863"
+  }
+}

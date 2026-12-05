@@ -1,0 +1,31 @@
+{
+  "file_name": "inv_23_eur_receipt.png",
+  "profile": "fr",
+  "expected_status": "VALID",
+  "expected_anomalies": [],
+  "ground_truth": {
+    "vendor_name": "LIBRAIRIE TECHNIQUE PARISIENNE",
+    "vendor_tax_id": "FR81398765432",
+    "invoice_number": "FR-2026-2023",
+    "issue_date": "2026-04-23",
+    "currency": "EUR",
+    "lines": [
+      {
+        "description": "Documentation architecture",
+        "quantity": "3",
+        "unit_price": "85.50",
+        "line_total": "256.50"
+      },
+      {
+        "description": "Hébergement Cloud VPS (mensuel)",
+        "quantity": "3",
+        "unit_price": "49.90",
+        "line_total": "149.70"
+      }
+    ],
+    "subtotal_ht": "406.20",
+    "tax_rate": "20.00",
+    "tax_amount": "81.24",
+    "total_ttc": "487.44"
+  }
+}

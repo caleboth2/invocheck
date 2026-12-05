@@ -1,0 +1,27 @@
+{
+  "file_name": "inv_30_trap_invalid_date.png",
+  "profile": "fr",
+  "expected_status": "QUARANTINE",
+  "expected_anomalies": [
+    "INVALID_DATE"
+  ],
+  "ground_truth": {
+    "vendor_name": "CAFÉ DE LA GARE",
+    "vendor_tax_id": "FR99887766554",
+    "invoice_number": "TICKET-8841",
+    "issue_date": null,
+    "currency": "EUR",
+    "lines": [
+      {
+        "description": "Repas client",
+        "quantity": "1",
+        "unit_price": "40.00",
+        "line_total": "40.00"
+      }
+    ],
+    "subtotal_ht": "40.00",
+    "tax_rate": "20.00",
+    "tax_amount": "8.00",
+    "total_ttc": "48.00"
+  }
+}

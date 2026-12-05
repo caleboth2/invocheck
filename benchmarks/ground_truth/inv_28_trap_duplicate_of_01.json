@@ -1,0 +1,27 @@
+{
+  "file_name": "inv_28_trap_duplicate_of_01.pdf",
+  "profile": "ohada",
+  "expected_status": "REJECTED",
+  "expected_anomalies": [
+    "DUPLICATE_FILE"
+  ],
+  "ground_truth": {
+    "vendor_name": "ENEO CAMEROUN SA",
+    "vendor_tax_id": "M059400001234A",
+    "invoice_number": "FAC-2026-1001",
+    "issue_date": "2026-03-08",
+    "currency": "XAF",
+    "lines": [
+      {
+        "description": "Onduleur 1500VA",
+        "quantity": "2",
+        "unit_price": "85000",
+        "line_total": "170000"
+      }
+    ],
+    "subtotal_ht": "170000",
+    "tax_rate": "19.25",
+    "tax_amount": "32725",
+    "total_ttc": "202725"
+  }
+}

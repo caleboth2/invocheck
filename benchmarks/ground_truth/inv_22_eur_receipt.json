@@ -1,0 +1,37 @@
+{
+  "file_name": "inv_22_eur_receipt.png",
+  "profile": "fr",
+  "expected_status": "VALID",
+  "expected_anomalies": [],
+  "ground_truth": {
+    "vendor_name": "LIBRAIRIE TECHNIQUE PARISIENNE",
+    "vendor_tax_id": "FR81398765432",
+    "invoice_number": "FR-2026-2022",
+    "issue_date": "2026-11-05",
+    "currency": "EUR",
+    "lines": [
+      {
+        "description": "Hébergement Cloud VPS (mensuel)",
+        "quantity": "1",
+        "unit_price": "49.90",
+        "line_total": "49.90"
+      },
+      {
+        "description": "Documentation architecture",
+        "quantity": "3",
+        "unit_price": "85.50",
+        "line_total": "256.50"
+      },
+      {
+        "description": "Licence logiciel supervision",
+        "quantity": "1",
+        "unit_price": "120.00",
+        "line_total": "120.00"
+      }
+    ],
+    "subtotal_ht": "426.40",
+    "tax_rate": "20.00",
+    "tax_amount": "85.28",
+    "total_ttc": "511.68"
+  }
+}

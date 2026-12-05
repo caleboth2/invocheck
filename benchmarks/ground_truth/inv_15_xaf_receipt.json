@@ -1,0 +1,31 @@
+{
+  "file_name": "inv_15_xaf_receipt.png",
+  "profile": "ohada",
+  "expected_status": "VALID",
+  "expected_anomalies": [],
+  "ground_truth": {
+    "vendor_name": "LOGISTIQUE DU WOURI SARL",
+    "vendor_tax_id": "M071500334455E",
+    "invoice_number": "FAC-2026-1015",
+    "issue_date": "2026-09-05",
+    "currency": "XAF",
+    "lines": [
+      {
+        "description": "Prestation audit IT",
+        "quantity": "3",
+        "unit_price": "150000",
+        "line_total": "450000"
+      },
+      {
+        "description": "Fournitures de bureau",
+        "quantity": "2",
+        "unit_price": "18500",
+        "line_total": "37000"
+      }
+    ],
+    "subtotal_ht": "487000",
+    "tax_rate": "19.25",
+    "tax_amount": "93748",
+    "total_ttc": "580748"
+  }
+}

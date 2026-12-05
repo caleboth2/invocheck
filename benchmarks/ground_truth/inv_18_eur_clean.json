@@ -1,0 +1,37 @@
+{
+  "file_name": "inv_18_eur_clean.pdf",
+  "profile": "fr",
+  "expected_status": "VALID",
+  "expected_anomalies": [],
+  "ground_truth": {
+    "vendor_name": "OVHCLOUD SAS",
+    "vendor_tax_id": "FR22424761419",
+    "invoice_number": "FR-2026-2018",
+    "issue_date": "2026-07-10",
+    "currency": "EUR",
+    "lines": [
+      {
+        "description": "Hébergement Cloud VPS (mensuel)",
+        "quantity": "3",
+        "unit_price": "49.90",
+        "line_total": "149.70"
+      },
+      {
+        "description": "Support technique niveau 2",
+        "quantity": "2",
+        "unit_price": "250.00",
+        "line_total": "500.00"
+      },
+      {
+        "description": "Licence logiciel supervision",
+        "quantity": "1",
+        "unit_price": "120.00",
+        "line_total": "120.00"
+      }
+    ],
+    "subtotal_ht": "769.70",
+    "tax_rate": "20.00",
+    "tax_amount": "153.94",
+    "total_ttc": "923.64"
+  }
+}

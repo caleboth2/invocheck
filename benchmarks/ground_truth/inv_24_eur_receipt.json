@@ -1,0 +1,37 @@
+{
+  "file_name": "inv_24_eur_receipt.png",
+  "profile": "fr",
+  "expected_status": "VALID",
+  "expected_anomalies": [],
+  "ground_truth": {
+    "vendor_name": "TRANSPORT EXPRESS RHÔNE",
+    "vendor_tax_id": "FR65987654321",
+    "invoice_number": "FR-2026-2024",
+    "issue_date": "2026-06-03",
+    "currency": "EUR",
+    "lines": [
+      {
+        "description": "Support technique niveau 2",
+        "quantity": "1",
+        "unit_price": "250.00",
+        "line_total": "250.00"
+      },
+      {
+        "description": "Licence logiciel supervision",
+        "quantity": "1",
+        "unit_price": "120.00",
+        "line_total": "120.00"
+      },
+      {
+        "description": "Documentation architecture",
+        "quantity": "1",
+        "unit_price": "85.50",
+        "line_total": "85.50"
+      }
+    ],
+    "subtotal_ht": "455.50",
+    "tax_rate": "20.00",
+    "tax_amount": "91.10",
+    "total_ttc": "546.60"
+  }
+}

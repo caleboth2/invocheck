@@ -1,0 +1,37 @@
+{
+  "file_name": "inv_17_eur_clean.pdf",
+  "profile": "fr",
+  "expected_status": "VALID",
+  "expected_anomalies": [],
+  "ground_truth": {
+    "vendor_name": "TRANSPORT EXPRESS RHÔNE",
+    "vendor_tax_id": "FR65987654321",
+    "invoice_number": "FR-2026-2017",
+    "issue_date": "2026-09-09",
+    "currency": "EUR",
+    "lines": [
+      {
+        "description": "Hébergement Cloud VPS (mensuel)",
+        "quantity": "3",
+        "unit_price": "49.90",
+        "line_total": "149.70"
+      },
+      {
+        "description": "Licence logiciel supervision",
+        "quantity": "2",
+        "unit_price": "120.00",
+        "line_total": "240.00"
+      },
+      {
+        "description": "Support technique niveau 2",
+        "quantity": "3",
+        "unit_price": "250.00",
+        "line_total": "750.00"
+      }
+    ],
+    "subtotal_ht": "1139.70",
+    "tax_rate": "20.00",
+    "tax_amount": "227.94",
+    "total_ttc": "1367.64"
+  }
+}

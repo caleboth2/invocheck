@@ -1,0 +1,27 @@
+{
+  "file_name": "inv_29_trap_missing_number.png",
+  "profile": "ohada",
+  "expected_status": "QUARANTINE",
+  "expected_anomalies": [
+    "MISSING_REQUIRED_FIELD"
+  ],
+  "ground_truth": {
+    "vendor_name": "STATION SERVICE MAKEPE",
+    "vendor_tax_id": "M031200776655K",
+    "invoice_number": null,
+    "issue_date": "2026-11-03",
+    "currency": "XAF",
+    "lines": [
+      {
+        "description": "Carburant Super 40L",
+        "quantity": "1",
+        "unit_price": "33600",
+        "line_total": "33600"
+      }
+    ],
+    "subtotal_ht": "33600",
+    "tax_rate": "0",
+    "tax_amount": "0",
+    "total_ttc": "33600"
+  }
+}

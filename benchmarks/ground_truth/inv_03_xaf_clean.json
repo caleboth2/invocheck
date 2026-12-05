@@ -1,0 +1,37 @@
+{
+  "file_name": "inv_03_xaf_clean.pdf",
+  "profile": "ohada",
+  "expected_status": "VALID",
+  "expected_anomalies": [],
+  "ground_truth": {
+    "vendor_name": "QUINCAILLERIE MODERNE AKWA",
+    "vendor_tax_id": "P088700192837B",
+    "invoice_number": "FAC-2026-1003",
+    "issue_date": "2026-10-15",
+    "currency": "XAF",
+    "lines": [
+      {
+        "description": "Prestation audit IT",
+        "quantity": "2",
+        "unit_price": "150000",
+        "line_total": "300000"
+      },
+      {
+        "description": "Maintenance serveur & réseau",
+        "quantity": "4",
+        "unit_price": "75000",
+        "line_total": "300000"
+      },
+      {
+        "description": "Onduleur 1500VA",
+        "quantity": "2",
+        "unit_price": "85000",
+        "line_total": "170000"
+      }
+    ],
+    "subtotal_ht": "770000",
+    "tax_rate": "19.25",
+    "tax_amount": "148225",
+    "total_ttc": "918225"
+  }
+}

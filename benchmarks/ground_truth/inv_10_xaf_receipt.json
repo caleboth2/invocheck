@@ -1,0 +1,25 @@
+{
+  "file_name": "inv_10_xaf_receipt.png",
+  "profile": "ohada",
+  "expected_status": "VALID",
+  "expected_anomalies": [],
+  "ground_truth": {
+    "vendor_name": "CAMTEL BUSINESS",
+    "vendor_tax_id": "M099800045612C",
+    "invoice_number": "FAC-2026-1010",
+    "issue_date": "2026-11-07",
+    "currency": "XAF",
+    "lines": [
+      {
+        "description": "Onduleur 1500VA",
+        "quantity": "3",
+        "unit_price": "85000",
+        "line_total": "255000"
+      }
+    ],
+    "subtotal_ht": "255000",
+    "tax_rate": "19.25",
+    "tax_amount": "49088",
+    "total_ttc": "304088"
+  }
+}

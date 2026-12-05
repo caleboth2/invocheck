@@ -1,0 +1,25 @@
+{
+  "file_name": "inv_16_eur_clean.pdf",
+  "profile": "fr",
+  "expected_status": "VALID",
+  "expected_anomalies": [],
+  "ground_truth": {
+    "vendor_name": "OVHCLOUD SAS",
+    "vendor_tax_id": "FR22424761419",
+    "invoice_number": "FR-2026-2016",
+    "issue_date": "2026-11-06",
+    "currency": "EUR",
+    "lines": [
+      {
+        "description": "Licence logiciel supervision",
+        "quantity": "3",
+        "unit_price": "120.00",
+        "line_total": "360.00"
+      }
+    ],
+    "subtotal_ht": "360.00",
+    "tax_rate": "20.00",
+    "tax_amount": "72.00",
+    "total_ttc": "432.00"
+  }
+}

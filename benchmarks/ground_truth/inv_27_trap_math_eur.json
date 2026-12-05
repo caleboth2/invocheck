@@ -1,0 +1,27 @@
+{
+  "file_name": "inv_27_trap_math_eur.pdf",
+  "profile": "fr",
+  "expected_status": "QUARANTINE",
+  "expected_anomalies": [
+    "MATH_MISMATCH"
+  ],
+  "ground_truth": {
+    "vendor_name": "CONSEIL DATA PARIS SAS",
+    "vendor_tax_id": "FR44112233445",
+    "invoice_number": "FR-2026-9027",
+    "issue_date": "2026-10-18",
+    "currency": "EUR",
+    "lines": [
+      {
+        "description": "Audit pipeline ETL",
+        "quantity": "1",
+        "unit_price": "250.00",
+        "line_total": "250.00"
+      }
+    ],
+    "subtotal_ht": "250.00",
+    "tax_rate": "20.00",
+    "tax_amount": "50.00",
+    "total_ttc": "305.00"
+  }
+}
