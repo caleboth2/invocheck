@@ -1,0 +1,12 @@
+name: fr
+description: Profil fiscal français
+allowed_currencies:
+  - EUR
+allowed_tax_rates:
+  - "0"
+  - "2.1"
+  - "5.5"
+  - "10"
+  - "20"
+rounding_tolerance: "0.01"
+require_tax_id: false

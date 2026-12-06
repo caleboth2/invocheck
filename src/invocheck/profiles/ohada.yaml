@@ -1,4 +1,4 @@
-name: OHADA
+name: ohada
 description : "Règles comptables zones CEMAC / OHADA (FCFA sans décimales)"
 allowed_currencies:
   - XAF

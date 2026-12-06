@@ -1,3 +1,4 @@
+from invocheck.core.hashing import compute_file_sha256
 from invocheck.core.models import (
     Anomaly,
     AnomalyCode,
@@ -7,6 +8,7 @@ from invocheck.core.models import (
     RawInvoiceExtraction,
     ValidatedInvoice,
 )
+from invocheck.core.pipeline import PipelineResult, process_invoice
 from invocheck.core.validator import audit_invoice
 
 __all__ = [
@@ -15,7 +17,10 @@ __all__ = [
     "AuditResult",
     "AuditStatus",
     "LineItem",
+    "PipelineResult",
     "RawInvoiceExtraction",
     "ValidatedInvoice",
     "audit_invoice",
+    "compute_file_sha256",
+    "process_invoice",
 ]
