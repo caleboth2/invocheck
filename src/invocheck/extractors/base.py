@@ -12,6 +12,10 @@ from invocheck.core.models import RawInvoiceExtraction
 SUPPORTED_EXTENSIONS: frozenset[str] = frozenset({".pdf", ".png", ".jpg", ".jpeg", ".webp"})
 
 
+class ExtractorError(RuntimeError):
+    """Erreur levée lorsqu'un backend d'extraction échoue ou expire."""
+
+
 class ExtractionOutput(BaseModel):
     """Résultat brut d'un extracteur accompagné de ses métriques d'exécution."""
 
