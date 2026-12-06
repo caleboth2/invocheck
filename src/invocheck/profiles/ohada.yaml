@@ -1,0 +1,11 @@
+name: OHADA
+description : "Règles comptables zones CEMAC / OHADA (FCFA sans décimales)"
+allowed_currencies:
+  - XAF
+  - XOF
+allowed_tax_rates:
+  - "0"
+  - "18"
+  - "19.25"
+rounding_tolerance: "1"
+require_tax_id: true
