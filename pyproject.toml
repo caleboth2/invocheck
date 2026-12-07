@@ -11,8 +11,10 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-gemini = ["google-genai>=0.1.0"]
-all = ["google-genai>=0.1.0"]
+gemini = ["google-genai>=1.0.0"]
+openai = ["openai>=1.50.0", "pypdf>=3.0.0"]
+all = ["google-genai>=1.0.0", "openai>=1.50.0", "pypdf>=3.0.0"]
+
 [project.scripts]
 invocheck = "invocheck.cli.main:app"
 
