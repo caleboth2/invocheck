@@ -62,13 +62,13 @@ def test_gemini_extractor_parses_structured_output_and_metrics() -> None:
 
     extractor = GeminiExtractor(
         api_key="fake-key",
-        model_name="gemini-2.5-flash",
+        model_name="gemini-3.5-flash-lite",
         client=mock_client,
     )
     output = extractor.extract(sample_pdf)
 
     assert output.provider == "gemini"
-    assert output.model_name == "gemini-2.5-flash"
+    assert output.model_name == "gemini-3.5-flash-lite"
     assert output.latency_ms >= 0.0
     assert output.input_tokens == 420
     assert output.output_tokens == 135

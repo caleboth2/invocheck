@@ -40,7 +40,7 @@ def _build_extractor(
     if normalized == "mock":
         return MockExtractor(ground_truth_dir=ground_truth_dir)
     if normalized == "gemini":
-        return GeminiExtractor(model_name=model or "gemini-2.5-flash")
+        return GeminiExtractor(model_name=model or "gemini-3.5-flash-lite")
     if normalized in {"openai-compat", "openai", "ollama"}:
         if not model or not model.strip():
             raise ValueError("L'option --model est requise pour le provider 'openai-compat'.")
@@ -337,6 +337,7 @@ def eval_command(
     known_hashes: set[str] = set()
     verdict_matches = 0
     anomaly_matches = 0
+    extracted_count = 0
     total_latency_ms = 0.0
     total_input_tokens = 0
     total_output_tokens = 0
@@ -367,7 +368,8 @@ def eval_command(
             if anomalies_ok:
                 anomaly_matches += 1
 
-            if result.extraction_meta is not None:
+            if result.extraction_meta is not None and not result.skipped_extraction:
+                extracted_count += 1
                 total_latency_ms += result.extraction_meta.latency_ms
                 total_input_tokens += result.extraction_meta.input_tokens or 0
                 total_output_tokens += result.extraction_meta.output_tokens or 0
@@ -390,16 +392,24 @@ def eval_command(
         item for item in details if not item["status_match"] or not item["anomalies_match"]
     ]
     total_docs = len(gt_files)
+    successful_docs = len(details)
+    extracted_accuracy_pct = (
+        round((verdict_matches / successful_docs) * 100, 2) if successful_docs > 0 else 0.0
+    )
+    avg_latency_ms = round(total_latency_ms / extracted_count, 3) if extracted_count > 0 else 0.0
+
     report: dict[str, Any] = {
         "provider": provider,
-        "model": model or ("mock-v1" if provider == "mock" else "default"),
+        "model": getattr(extractor, "_model_name", model or "mock-v1"),
         "total_documents": total_docs,
+        "extracted_documents": extracted_count,
         "verdict_matches": verdict_matches,
         "verdict_accuracy_pct": round((verdict_matches / total_docs) * 100, 2),
+        "extracted_accuracy_pct": extracted_accuracy_pct,
         "anomaly_matches": anomaly_matches,
         "anomaly_accuracy_pct": round((anomaly_matches / total_docs) * 100, 2),
         "total_latency_ms": round(total_latency_ms, 3),
-        "avg_latency_ms": round(total_latency_ms / total_docs, 3),
+        "avg_latency_ms": avg_latency_ms,
         "total_input_tokens": total_input_tokens,
         "total_output_tokens": total_output_tokens,
         "errors": errors,
@@ -415,6 +425,8 @@ def eval_command(
         )
 
     typer.echo(json.dumps(report, indent=2, ensure_ascii=False))
+    if errors:
+        raise typer.Exit(code=2)
 
 
 if __name__ == "__main__":

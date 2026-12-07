@@ -121,10 +121,10 @@ class GeminiExtractor(BaseExtractor):
         self,
         *,
         api_key: str | None = None,
-        model_name: str = "gemini-2.5-flash",
-        timeout_seconds: float = 30.0,
-        max_retries: int = 2,
-        retry_backoff_seconds: float = 1.0,
+        model_name: str = "gemini-3.5-flash-lite",
+        timeout_seconds: float = 45.0,
+        max_retries: int = 4,
+        retry_backoff_seconds: float = 2.0,
         client: Any = None,
     ) -> None:
         if genai is None or types is None:

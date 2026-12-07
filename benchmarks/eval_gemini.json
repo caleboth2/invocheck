@@ -1,0 +1,309 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "total_documents": 30,
+  "extracted_documents": 29,
+  "verdict_matches": 30,
+  "verdict_accuracy_pct": 100.0,
+  "extracted_accuracy_pct": 100.0,
+  "anomaly_matches": 30,
+  "anomaly_accuracy_pct": 100.0,
+  "total_latency_ms": 306471.747,
+  "avg_latency_ms": 10567.991,
+  "total_input_tokens": 24901,
+  "total_output_tokens": 7653,
+  "errors": [],
+  "mismatches": [],
+  "details": [
+    {
+      "file_name": "inv_01_xaf_clean.pdf",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_02_xaf_clean.pdf",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_03_xaf_clean.pdf",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_04_xaf_clean.pdf",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_05_xaf_clean.pdf",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_06_xaf_clean.pdf",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_07_xaf_clean.pdf",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_08_xaf_clean.pdf",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_09_xaf_receipt.png",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_10_xaf_receipt.png",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_11_xaf_receipt.png",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_12_xaf_receipt.png",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_13_xaf_receipt.png",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_14_xaf_receipt.png",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_15_xaf_receipt.png",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_16_eur_clean.pdf",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_17_eur_clean.pdf",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_18_eur_clean.pdf",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_19_eur_clean.pdf",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_20_eur_clean.pdf",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_21_eur_clean.pdf",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_22_eur_receipt.png",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_23_eur_receipt.png",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_24_eur_receipt.png",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_25_eur_receipt.png",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "status_match": true,
+      "expected_anomalies": [],
+      "actual_anomalies": [],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_26_trap_math_xaf.pdf",
+      "expected_status": "QUARANTINE",
+      "actual_status": "QUARANTINE",
+      "status_match": true,
+      "expected_anomalies": [
+        "MATH_MISMATCH"
+      ],
+      "actual_anomalies": [
+        "MATH_MISMATCH"
+      ],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_27_trap_math_eur.pdf",
+      "expected_status": "QUARANTINE",
+      "actual_status": "QUARANTINE",
+      "status_match": true,
+      "expected_anomalies": [
+        "MATH_MISMATCH"
+      ],
+      "actual_anomalies": [
+        "MATH_MISMATCH"
+      ],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_28_trap_duplicate_of_01.pdf",
+      "expected_status": "REJECTED",
+      "actual_status": "REJECTED",
+      "status_match": true,
+      "expected_anomalies": [
+        "DUPLICATE_FILE"
+      ],
+      "actual_anomalies": [
+        "DUPLICATE_FILE"
+      ],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_29_trap_missing_number.png",
+      "expected_status": "QUARANTINE",
+      "actual_status": "QUARANTINE",
+      "status_match": true,
+      "expected_anomalies": [
+        "MISSING_REQUIRED_FIELD"
+      ],
+      "actual_anomalies": [
+        "MISSING_REQUIRED_FIELD"
+      ],
+      "anomalies_match": true
+    },
+    {
+      "file_name": "inv_30_trap_invalid_date.png",
+      "expected_status": "QUARANTINE",
+      "actual_status": "QUARANTINE",
+      "status_match": true,
+      "expected_anomalies": [
+        "INVALID_DATE"
+      ],
+      "actual_anomalies": [
+        "INVALID_DATE"
+      ],
+      "anomalies_match": true
+    }
+  ]
+}
