@@ -15,7 +15,20 @@ dependencies = [
 gemini = ["google-genai>=1.0.0"]
 openai = ["openai>=1.50.0", "pypdf>=5.0.0"]
 postgres = ["psycopg[binary]>=3.2.0"]
-all = ["google-genai>=1.0.0", "openai>=1.50.0", "pypdf>=5.0.0", "psycopg[binary]>=3.2.0"]
+api = [
+    "fastapi>=0.115.0",
+    "python-multipart>=0.0.20",
+    "uvicorn[standard]>=0.34.0",
+]
+all = [
+    "fastapi>=0.115.0",
+    "google-genai>=1.0.0",
+    "openai>=1.50.0",
+    "psycopg[binary]>=3.2.0",
+    "pypdf>=5.0.0",
+    "python-multipart>=0.0.20",
+    "uvicorn[standard]>=0.34.0",
+]
 
 [project.scripts]
 invocheck = "invocheck.cli.main:app"
@@ -33,6 +46,7 @@ select = ["E", "F", "I", "UP", "B", "SIM"]
 
 [dependency-groups]
 dev = [
+    "httpx>=0.28.0",
     "pillow>=13.0.0",
     "pytest>=9.2.0",
     "reportlab>=5.1.3",

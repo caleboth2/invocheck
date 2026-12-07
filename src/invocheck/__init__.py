@@ -1,2 +1,7 @@
-def hello() -> str:
-    return "Hello from invocheck!"
+"""Package invocheck : extraction structurée et audit comptable déterministe."""
+
+from __future__ import annotations
+
+__version__ = "0.1.0"
+
+__all__ = ["__version__"]
