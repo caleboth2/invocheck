@@ -7,8 +7,8 @@ from unittest.mock import MagicMock
 
 import pytest
 from fastapi.testclient import TestClient
-from invocheck.api.main import app
 
+from invocheck.api.main import app
 from invocheck.extractors import ExtractorError
 
 client = TestClient(app)
